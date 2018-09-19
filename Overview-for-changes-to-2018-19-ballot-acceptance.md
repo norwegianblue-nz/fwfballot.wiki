@@ -13,6 +13,7 @@ As mentioned, mandatory donation can't be done within time as there is currently
 Therefore we couldn't find a way to make it a partial online system and still keep the human factors to a minimum - acceptance and donation have to be strongly linked to work. In time software might change, but not for this year.
 
 1. Fixed amount for ballot entry. (We will make this simpler if we can.) Will continue to be be manually checked.
+`_Fixed amounts included for 2018-19 entry - mostly seem to be working. Still manual confirmation that a party has paid correct amount._`
 
 2. Ballot acceptance and donation off line - currently no other way to achieve tight tie between acceptance and donation:
 
@@ -26,10 +27,12 @@ Therefore we couldn't find a way to make it a partial online system and still ke
     Once we have received your acceptance and donation form we will confirm your block.
 
     To DECLINE your block please click here to go to your FWF account."
+`_Wording needs changing - think on how to 'attach' document - probably a link_`
 
     ii. Hunter makes donation and sends back form. Donation made and reconciled against party.
     iii. Hunters declining do so via online page.
     NOTE: talking to Andrew raised the question that maybe better to simply keep both accept AND decline off line. Might otherwise add confusion or frustration from hunters (I can accept off line, why not decline? or visa versa). Please advise if you want to keep an online 'decline' option or go both offline.
+_`Not had a specific reply on this so go with what we decide.`_
 
 3. FWF receive acceptance form and mark party as accepted/confirmed. FWF reconcile any/all donations externally.
 
@@ -40,3 +43,4 @@ Therefore we couldn't find a way to make it a partial online system and still ke
 6. Closer to blocks opening, Roger takes over and calls a list of possibles. He then allocates manually and sends email. Hunters then follow above process.
 
 We talked about the Party Leader concept; you were happy with the idea. On reflection this may some time. To ensure a good return on time invested, what real benefits are there for FWF?
+_`Revisit for 2019-20 ballot - might be helpful for general communication.`_
